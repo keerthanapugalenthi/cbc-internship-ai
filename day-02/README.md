@@ -1,12 +1,6 @@
 # Day 2: Data with pandas
 
-What I built: ...
-
-What it printed: ...
-
-What I learned: ...
-
-![output](output.png)
+![output](output_day2.png)
 
 > How: open Day 2 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above (keep the picture line).
 
